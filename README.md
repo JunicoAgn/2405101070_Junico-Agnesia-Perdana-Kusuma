@@ -17,14 +17,14 @@ selama satu semester.
 |---|---|---|
 | 01 | [Topik Praktikum 01] | [Folder](./Modul-01/) |
 | 02 | [Topik Praktikum 02] | [Folder](./Modul-02/) |
-| 03 | [Topik Praktikum 01] | [Folder](./Modul-03/) |
-| 04 | [Topik Praktikum 02] | [Folder](./Modul-04/) |
-| 05 | [Topik Praktikum 01] | [Folder](./Modul-05/) |
-| 06 | [Topik Praktikum 02] | [Folder](./Modul-06/) |
-| 07 | [Topik Praktikum 01] | [Folder](./Modul-07/) |
-| 08 | [Topik Praktikum 02] | [Folder](./Modul-08/) |
-| 09 | [Topik Praktikum 01] | [Folder](./Modul-09/) |
-| 10 | [Topik Praktikum 02] | [Folder](./Modul-10/) |
+| 03 | [Topik Praktikum 03] | [Folder](./Modul-03/) |
+| 04 | [Topik Praktikum 04] | [Folder](./Modul-04/) |
+| 05 | [Topik Praktikum 05] | [Folder](./Modul-05/) |
+| 06 | [Topik Praktikum 06] | [Folder](./Modul-06/) |
+| 07 | [Topik Praktikum 07] | [Folder](./Modul-07/) |
+| 08 | [Topik Praktikum 08] | [Folder](./Modul-08/) |
+| 09 | [Topik Praktikum 09] | [Folder](./Modul-09/) |
+| 10 | [Topik Praktikum 10] | [Folder](./Modul-10/) |
 
 ## Cara Menjalankan Aplikasi
 
