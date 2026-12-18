@@ -36,5 +36,7 @@ https://github.com/JunicoAgn/2405101070_Junico-Agnesia-Perdana-Kusuma.git
 
 3. Buka file index.html di browser (atau gunakan Live Server di VS Code).
 
+4. Untuk Modul 8-10 Menggunakan index.php (gunakan xampp atau laragon untuk mengkoneksikan dengan localhost)
+
 ## Referensi
 - Naistudio Academy
